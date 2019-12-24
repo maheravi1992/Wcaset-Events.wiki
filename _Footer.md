@@ -1,1 +1,1 @@
-https://wcaset.com/dubai
+https://wcaset.com
